@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Creative Gallery - Sivagurunathan Portfolio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#49e619",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152111",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #152111; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2c3829; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #49e619; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#131811] dark:text-white font-display overflow-x-hidden min-h-screen flex flex-col">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-[#2c3829] bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 py-4">
+<div class="max-w-[1280px] mx-auto flex items-center justify-between">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined !text-[32px]">terminal</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight">Sivagurunathan Portfolio</h2>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a href="tech.html" class="text-sm font-medium hover:text-primary transition-colors" href="#">Work</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<a href="photography.html" class="text-sm font-medium text-primary" href="#">Photography</a>
+<a  href="contact.html" class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex h-10 items-center justify-center rounded-full bg-primary px-6 text-[#131811] text-sm font-bold hover:bg-primary/90 transition-all">
+<span>Download Resume</span>
+</button>
+<button class="md:hidden text-current">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col justify-center py-12 px-6 sm:px-10 lg:px-20">
+<div class="max-w-[1280px] w-full mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+<!-- Left Column: Text Content -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<span class="h-px w-8 bg-primary"></span>
+<span class="text-primary text-xs font-bold uppercase tracking-widest">Creative Outlet</span>
+</div>
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight">
+                            BEYOND THE <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-green-300">CODE</span>
+</h1>
+<h2 class="text-xl md:text-2xl font-light opacity-80">
+                            The world through my lens
+                        </h2>
+</div>
+<div class="prose dark:prose-invert max-w-none">
+<p class="text-base md:text-lg leading-relaxed opacity-90">
+                            Beyond the lines of code, I find immense joy in the art of photography. This creative outlet hones my <strong class="text-primary font-bold">eye for detail</strong>, composition, and problem-solving—skills that seamlessly translate back into my development work.
+                        </p>
+</div>
+<!-- Achievement Chip -->
+<div class="flex flex-wrap gap-3">
+<div class="inline-flex items-center gap-3 rounded-full border border-primary/20 bg-primary/5 dark:bg-primary/10 px-5 py-3 pr-6">
+<span class="material-symbols-outlined text-primary">emoji_events</span>
+<div class="flex flex-col">
+<span class="text-xs uppercase tracking-wider text-primary font-bold">Runner-up</span>
+<span class="text-sm font-medium">University Photography Competition</span>
+</div>
+</div>
+</div>
+<!-- CTA -->
+<div class="pt-2">
+<p class="mb-4 text-sm opacity-70">Want to see the full collection?</p>
+<a class="inline-flex items-center gap-2 text-primary hover:text-white transition-colors group" href="#">
+<span class="text-lg font-bold border-b-2 border-primary pb-0.5">Explore Behance Portfolio</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Gallery Grid -->
+<div class="lg:col-span-7 w-full h-full">
+<!-- Asymmetrical Grid -->
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 h-full min-h-[500px]">
+<!-- Tall Feature Image -->
+<div class="col-span-1 md:col-span-1 md:row-span-2 relative group overflow-hidden rounded-xl h-full">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Abstract architectural detail showing sharp angles and glass reflecting the sky" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZh6hPart4m_lldSLFKvQh9VJRWjAS60R4bHXpomaxYaMZ04Lfm-T504P0G0jB0ydFfg486GJsVlDoO-PEFLoMV15KnAdV8bK-lwcZ54U6sO0Q7T-IneGpgI5TkbxSJpX2PO0qkZ0WahUn6TVwMs5fGb-JmesAQ1kYRg_jKIq-mgwTBQYzabOO_Iieb2T2EyNpCXIRMWRkryDEe2qHKFIedU_r_s_kidjkMn5WLDo2M8D10I6wuNHcViRKIwmznLa2D0qk7NihV1M');">
+</div>
+<!-- Overlay Info -->
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-white text-xs font-bold uppercase tracking-wider">Architecture</p>
+<p class="text-gray-300 text-[10px]">Sony A7III • 35mm</p>
+</div>
+</div>
+<!-- Top Right Large Block -->
+<div class="col-span-1 md:col-span-2 relative group overflow-hidden rounded-xl h-64 md:h-auto">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Macro photography of mountain landscape during sunset with warm lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8qESGAl3aLkTF2t_9h4hyF3dB9Zgd2v5Lmsp47q-BmUrACWlVduyIFnCt7hnSWC_6qBkLkg6_x0J-1B1m9_13XfAw4rj0nnPpf33pM8xSm14BsdJUQPMSM9acFiRisrmKTDLdD_JgnJVfYyMzinc3sKaXSWBGEEqbmcwUttPGA1Go-4EQ817oVEtIcEuempRdyXrVGXV2_YXePdc9LKFllCagS9yP2kC04CviwnKr1IT-7N0GtgC_zF8-5fL3VjFa2J1xiobte3M');">
+</div>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-white text-xs font-bold uppercase tracking-wider">Landscape</p>
+<p class="text-gray-300 text-[10px]">f/2.8 • 1/1000s</p>
+</div>
+</div>
+<!-- Bottom Right Square 1 -->
+<div class="col-span-1 relative group overflow-hidden rounded-xl h-48 md:h-64">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Close up of mechanical gears and abstract technology textures" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCt6CA8CX3pMRLXBssH3nNfYWBnqSrgFrrdSiNGvTZYVVzFriw7tQdzDTN4q2jikChKJMLq9BThXUonCglYiKTbgu55cT9JtvgToJMBFGLFRBtggAzL1jdsfjZOvrdZUziZbJxtR6qboeJBrFRs3M1QESn-JLPgrxqLPyzXLYIVILg9XQSbSLH29OEwj8wcddqddCl1AwD7fmvZY3hczSHUQCtI5ldU9L7m6QQ2iMuMJoWbwTxallUCjtQglbrj1o6_6OHOK_jjIws');">
+</div>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-white text-xs font-bold uppercase tracking-wider">Macro</p>
+</div>
+</div>
+<!-- Bottom Right Square 2 -->
+<div class="col-span-1 relative group overflow-hidden rounded-xl h-48 md:h-64">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Black and white street photography with high contrast shadows" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkm76ixSjFcomekbcDaUF6613HbCud-u2CctqQgslNB45h_iz7XPm-SiuZ-Ae_anc-8AhaV0eYa3PRGe6bTlT00jEIGwHdNCUlqZw-v4eRsore4bWQr4bWwbH3Ix3G2zBTmrNeBW2Y7S5gMvWRVdDAWGRtb4fXtGCyn-Nv87W5T852fk-5oQ230gnmcAXl-gtGBVoIROiO5YSBTY-446egtipz7xuMC5Lu4QND4hkfcMq24ZNyRRUTs-3DJSXgny933t9hUZscfF0');">
+</div>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<p class="text-white text-xs font-bold uppercase tracking-wider">Street</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
